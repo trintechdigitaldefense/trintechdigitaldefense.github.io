@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "ransomware-statistics-2026",
+      "title": "Ransomware in 2026: The Numbers Behind the Extortion Economy",
+      "date": "2026-12-02",
+      "category": "Threat Analysis / Business Risk",
+      "tags": [
+        "ransomware",
+        "statistics",
+        "extortion",
+        "data theft",
+        "leak sites",
+        "Trinidad",
+        "QR codes"
+      ],
+      "word_count": 2645,
+      "url": "https://trintechdigitaldefense.github.io/blog/ransomware-statistics-2026",
+      "image": "https://trintechdigitaldefense.github.io/images/ransomware-statistics-2026.png"
+    },
+    {
       "slug": "waf-not-protecting-you-2026",
       "title": "Web Application Firewalls: Why Your WAF Is Not Protecting You",
       "date": "2026-11-25",

@@ -39,9 +39,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="site-header">
 <div class="status-bar" role="status" aria-label="Service status">
-  <div class="status-item"><div class="status-dot green"></div><span class="status-label">Systems</span><span class="status-val">Operational</span></div>
-  <div class="status-item"><div class="status-dot cyan"></div><span class="status-label">Monitoring</span><span class="status-val">24/7</span></div>
-  <div class="status-item"><div class="status-dot gold"></div><span class="status-label">Avg Response</span><span class="status-val">&lt; 24h</span></div>
+  <div class="status-item"><div class="status-dot green"></div><span class="status-label">Service Model</span><span class="status-val">Supervised Pilot</span></div>
+  <div class="status-item"><div class="status-dot cyan"></div><span class="status-label">Sentinel</span><span class="status-val">Continuous</span></div>
+  <div class="status-item"><div class="status-dot gold"></div><span class="status-label">Human Review</span><span class="status-val">By Schedule</span></div>
   <div class="status-item"><div class="status-dot green"></div><span class="status-label">NDA</span><span class="status-val">Standard</span></div>
 </div>
 <nav class="site-nav" aria-label="Primary">
@@ -54,7 +54,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
     <li><a href="/health-check/">Health Check</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="/trintech/">Products</a></li>
-    <li><a href="/sentinel/">Sentinel</a></li>
+    <li><a href="/sentinel/">Sentinel</a> · <a href="/monitoring-operations/">Monitoring operations</a></li>
     <li><a href="#cases">Cases</a></li>
     <li><a href="#pricing">Pricing</a></li>
     <li><a href="#faq">FAQ</a></li>
@@ -71,14 +71,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
   <p class="hero-tag">Based in Trinidad &amp; Tobago — serving Trinidad &amp; Tobago</p>
   <h1>DEFEND.<br><span class="accent">DETECT.</span><br>DOMINATE.</h1>
   <div class="hero-divider"></div>
-  <p class="hero-sub"><strong>TrinTech Digital Defense</strong> is a Trinidad &amp; Tobago cybersecurity firm led by Jason Ramdharry. 24/7 monitoring, active deception, and reporting — plus authorised assessments for businesses that need real visibility without a full enterprise SOC budget.</p>
+  <p class="hero-sub"><strong>TrinTech Digital Defense</strong> is a Trinidad &amp; Tobago cybersecurity firm led by Jason Ramdharry. supervised 24/7 pilot monitoring, validated active deception deployments, and reporting — plus authorised assessments for businesses that need real visibility without a full enterprise SOC budget.</p>
   <div class="hero-ctas">
     <a href="#pricing" class="btn-cyan">View Packages</a>
     <a href="#contact" class="btn-outline">Free Scoping Call</a>
     <a href="https://wa.me/18683620679?text=Hi%20TrinTech%2C%20I%20need%20cybersecurity%20help." target="_blank" rel="noopener" class="btn-wa">WhatsApp</a>
   </div>
   <div class="hero-stats">
-    <div class="stat"><span class="stat-num">24</span><span class="stat-lbl">H Response Target</span></div>
+    <div class="stat"><span class="stat-num">24/7</span><span class="stat-lbl">Automated Monitoring</span></div>
     <div class="stat"><span class="stat-num">NDA</span><span class="stat-lbl">On Every Engagement</span></div>
     <div class="stat"><span class="stat-num">2</span><span class="stat-lbl">Managed Packages</span></div>
     <div class="stat"><span class="stat-num">Report</span><span class="stat-lbl">With Every Engagement</span></div>
@@ -111,7 +111,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
       <div class="about-summary">Founder of TrinTech Digital Defense. Focused on vulnerability assessment, network auditing, OSINT, and managed monitoring with active deception for businesses in Trinidad and Tobago.</div>
       <div class="s-tag" style="margin-bottom:1rem">// Core offerings</div>
       <ul class="exp-bullets">
-        <li>24/7 monitoring with active deception and client reporting</li>
+        <li>Continuous Sentinel monitoring with supervised alert review and client reporting</li>
         <li>Authorised web, Android, and network assessments</li>
         <li>OSINT, digital footprint analysis, and cyber fraud investigation</li>
         <li>NDA-backed engagements with written findings and remediation guidance</li>
@@ -128,7 +128,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
     <p class="s-sub" style="margin-top:.6rem">New clients usually start with the <a href="/health-check/" style="color:var(--cyan)">Business Cyber Health Check</a> — a scoped review and a plain-language report. The 15-minute call is free. The review is quoted. It is not a free audit.</p>
   </div>
   <div class="services-grid">
-    <div class="service-card"><div class="sc-num">01 //</div><div class="sc-name">24/7 Monitoring &amp; Deception</div><div class="sc-desc">Continuous monitoring, active deception, and reporting. Not a full enterprise SOC — clear human oversight and scoped response.</div></div>
+    <div class="service-card"><div class="sc-num">01 //</div><div class="sc-name">Supervised 24/7 Monitoring</div><div class="sc-desc">Sentinel provides continuous automated monitoring on supported always-on deployments, with human alert review and escalation under each client’s agreed coverage schedule. Mirage deception is activated only after site deployment and soak acceptance.</div></div>
     <div class="service-card"><div class="sc-num">02 //</div><div class="sc-name">OSINT &amp; Digital Surveillance</div><div class="sc-desc">Digital footprint analysis using theHarvester, Maltego, Sherlock, SpiderFoot and related tooling.</div></div>
     <div class="service-card"><div class="sc-num">03 //</div><div class="sc-name">Web &amp; Android Assessment</div><div class="sc-desc">Authorised testing of web apps and Android devices with written findings.</div></div>
     <div class="service-card"><div class="sc-num">04 //</div><div class="sc-name">Network Auditing</div><div class="sc-desc">Mapping, scanning, and vulnerability discovery. FortifyOne and related audit tooling support this line of work.</div></div>
@@ -176,25 +176,25 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
   <div class="pricing-header">
     <div>
       <h2 class="s-title">SERVICE PRICING</h2>
-      <p class="s-sub">Prices in Trinidad &amp; Tobago dollars (TT$). Every managed package includes 24/7 monitoring, active deception, and reporting. Not a full enterprise SOC.</p>
+      <p class="s-sub">Prices in Trinidad &amp; Tobago dollars (TT$). Managed packages are anchored by Sentinel supervised 24/7 pilot monitoring and reporting. Mirage deception and CyberGuardian response capabilities are enabled only after their site-specific acceptance gates pass. Not a full enterprise SOC.</p>
     </div>
     <div class="pricing-note">Direct engagement<br>trintechdigitaldefense@gmail.com<br>WhatsApp: +1 (868) 362-0679</div>
   </div>
-  <div class="pricing-cat">[ MANAGED DEFENSE PACKAGES ] — Monthly · 24/7 monitoring · Active deception · Reporting</div>
+  <div class="pricing-cat">[ MANAGED DEFENSE PACKAGES ] — Monthly · Sentinel supervised 24/7 pilot monitoring · Reporting</div>
   <div class="baseline-grid">
     <div class="pkg featured">
       <div class="pkg-badge">Core</div>
       <div class="pkg-tier">[ PACKAGE 1 ]</div>
       <div class="pkg-name">MIRAGE + SENTINEL + FORTIFYONE</div>
-      <div class="pkg-scope">24/7 ACTIVE MONITORING · Active deception · Reporting</div>
-      <div class="pkg-desc">Mirage deception, Sentinel host defense, and FortifyOne audit capability in one monthly package. Continuous visibility and reporting without claiming a full SOC.</div>
+      <div class="pkg-scope">SENTINEL SUPERVISED 24/7 PILOT MONITORING · Reporting</div>
+      <div class="pkg-desc">Sentinel provides continuous host monitoring on supported always-on deployments, with supervised alert review under the agreed client coverage schedule. Mirage deception is configured only after its site-specific deployment and soak acceptance; FortifyOne adds audit capability. Not a full SOC.</div>
       <div class="pkg-price"><sup>TT$</sup>1,350<span>/mo</span></div>
       <div class="pkg-note">// Managed monthly · 24/7 monitoring<br>// +TT$200 one-time if monitoring device required</div>
       <ul class="pkg-features">
-        <li>Mirage — network deception &amp; canaries</li>
+        <li>Mirage — network deception &amp; canaries, enabled after site deployment and soak acceptance</li>
         <li>Sentinel — FIM, SSH defense, persistence hunting</li>
         <li>FortifyOne — audit and assessment support</li>
-        <li>24/7 monitoring and active deception</li>
+        <li>Continuous Sentinel monitoring with supervised alert review under the signed coverage schedule</li>
         <li>Client-ready reporting</li>
         <li>WhatsApp / Telegram alert options</li>
       </ul>
@@ -203,14 +203,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
     <div class="pkg">
       <div class="pkg-tier">[ PACKAGE 2 ]</div>
       <div class="pkg-name">FULL STACK + CYBERAUDIT + CYBERGUARDIAN</div>
-      <div class="pkg-scope">24/7 ACTIVE MONITORING · Everything in Package 1 · Plus coordination layer</div>
-      <div class="pkg-desc">All of Package 1, plus CyberAudit Dashboard and CyberGuardian for detection coordination with human-approved response actions. Still not a full enterprise SOC.</div>
+      <div class="pkg-scope">SENTINEL SUPERVISED 24/7 PILOT MONITORING · Everything in Package 1 · Plus coordination layer</div>
+      <div class="pkg-desc">All of Package 1, plus CyberAudit Dashboard and CyberGuardian for detection coordination. CyberGuardian remains a controlled, human-gated pilot component and is not enabled for client response until its operational drills and site acceptance are signed off. Still not a full enterprise SOC.</div>
       <div class="pkg-price"><sup>TT$</sup>2,350<span>/mo</span></div>
       <div class="pkg-note">// Managed monthly · 24/7 monitoring<br>// +TT$200 one-time if monitoring device required</div>
       <ul class="pkg-features">
         <li>Everything in Package 1</li>
         <li>CyberAudit Dashboard</li>
-        <li>CyberGuardian — human-gated response</li>
+        <li>CyberGuardian — human-gated pilot coordination; response actions enabled only after operational drill acceptance</li>
         <li>Fleet visibility and operator reports</li>
         <li>24/7 monitoring and active deception</li>
         <li>Clearer coordination across tools</li>
@@ -333,11 +333,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
   <p class="s-tag" style="text-align:center">// faq.resolve()</p>
   <h2 class="s-title" style="text-align:center">FREQUENTLY ASKED QUESTIONS</h2>
   <div class="faq-grid">
-    <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">How can TrinTech Digital Defense help protect my business?<span class="faq-icon">+</span></button><div class="faq-answer"><p>We provide one-time cybersecurity audits, vulnerability and exposure assessments, DNS and email security reviews, endpoint checks, optional OSINT, authorised web and Android assessments, and 24/7 active monitoring. The Essential Security Audit is designed for micro-businesses; the Advanced Business Security Audit adds firewall, Wi-Fi, identity and security-log reviews, plus a remediation roadmap. Managed monitoring packages use Mirage, Sentinel and FortifyOne; Package 2 also adds the CyberAudit Dashboard and CyberGuardian.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">How can TrinTech Digital Defense help protect my business?<span class="faq-icon">+</span></button><div class="faq-answer"><p>We provide one-time cybersecurity audits, vulnerability and exposure assessments, DNS and email security reviews, endpoint checks, optional OSINT, authorised web and Android assessments, and 24/7 active monitoring. The Essential Security Audit is designed for micro-businesses; the Advanced Business Security Audit adds firewall, Wi-Fi, identity and security-log reviews, plus a remediation roadmap. Managed monitoring packages are anchored by Sentinel supervised 24/7 pilot monitoring; Mirage is activated only after site deployment and soak acceptance. CyberGuardian response remains gated by operational drills. The service is not a staffed 24/7 SOC. Packages use Mirage, Sentinel and FortifyOne; Package 2 also adds the CyberAudit Dashboard and CyberGuardian.</p></div></div>
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Can TrinTech help secure my business CCTV or IP cameras?<span class="faq-icon">+</span></button><div class="faq-answer"><p>Yes. Our one-time CCTV Security Assessment (up to 5 cameras) reviews camera account security, firmware, remote access, and common security weaknesses, with a written report. CCTV Security Hardening adds agreed configuration improvements, network segmentation where supported, firewall and access restrictions, and secure remote access, followed by a remediation report. Both services require written authorisation and a confirmed scope. Final pricing depends on the equipment and work involved.</p></div></div>
-    <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Should I choose a one-time security audit or ongoing 24/7 monitoring?<span class="faq-icon">+</span></button><div class="faq-answer"><p>A one-time audit is a scoped review of your business security. Depending on the selected tier, it can assess external exposure, ports and services, DNS and email security, SSL/TLS, vulnerabilities, endpoints, firewall and router settings, Wi-Fi, identity and access controls, and available security logs. You receive a written report with prioritised findings and practical recommendations. 24/7 active monitoring is an ongoing monthly service that watches supported systems, uses active deception to surface suspicious activity, and provides alerts and reporting. Monitoring requires a dedicated device on your network and written authorisation.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Should I choose a one-time security audit or ongoing 24/7 monitoring?<span class="faq-icon">+</span></button><div class="faq-answer"><p>A one-time audit is a scoped review of your business security. Depending on the selected tier, it can assess external exposure, ports and services, DNS and email security, SSL/TLS, vulnerabilities, endpoints, firewall and router settings, Wi-Fi, identity and access controls, and available security logs. You receive a written report with prioritised findings and practical recommendations. Sentinel supervised 24/7 pilot monitoring is an ongoing monthly service that continuously monitors supported, always-on hosts and generates alerts and reports. Human alert review follows the coverage schedule agreed in writing for each client; it is not a staffed 24/7 SOC. Mirage deception is enabled only after site deployment and soak acceptance. Monitoring requires a dedicated device on your network and written authorisation.</p></div></div>
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">How does your monitoring identify suspicious activity?<span class="faq-icon">+</span></button><div class="faq-answer"><p>Mirage places decoys on the network: fake services, honey tokens, and canary files. Sentinel watches the host for file changes, reverse shells, and persistence. If someone opens a decoy, uses a fake credential, or probes a fake service, that raises an alert. Alerts can go to WhatsApp or Telegram, with a written report. Isolate, kill, or block runs through CyberGuardian only after a person approves it. Monitoring needs a signed NDA, written permission, and a device on your network.</p></div></div>
-    <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Does your monitoring service include a full security operations centre (SOC)?<span class="faq-icon">+</span></button><div class="faq-answer"><p>No. Packages include 24/7 monitoring, active deception, and reporting. Response actions, especially isolate, kill, or block, are scoped and human-approved. We do not claim a full enterprise SOC.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Does your monitoring service include a full security operations centre (SOC)?<span class="faq-icon">+</span></button><div class="faq-answer"><p>No. Sentinel provides continuous automated monitoring with supervised human alert review under the coverage schedule agreed for each client. This is not a staffed 24/7 SOC. Mirage deception and CyberGuardian response features are subject to their own deployment and acceptance gates. Response actions, especially isolate, kill, or block, are scoped and human-approved.</p></div></div>
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">What will I receive after my audit or security assessment?<span class="faq-icon">+</span></button><div class="faq-answer"><p>A written report: what was in scope, what is weak, why it matters, and what to do next. A Health Check also includes a plain risk rating, three priorities, a 30/60/90-day plan, and a short briefing in ordinary language. Audits include a debrief when that is in the written scope.</p></div></div>
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">How long will my security assessment take?<span class="faq-icon">+</span></button><div class="faq-answer"><p>OSINT is often a few hours. A web or Android assessment is usually 1–3 business days. A full audit, including the report, is usually 1–5 business days. The written scope confirms the time before you pay.</p></div></div>
     <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Will my business information and findings remain confidential?<span class="faq-icon">+</span></button><div class="faq-answer"><p>Yes. Engagements begin with a signed NDA. Findings and methods are not shared without your written permission.</p></div></div>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#030a0e">
+<title>Monitoring Operations | TrinTech Digital Defense</title>
+<meta name="description" content="How TrinTech supervised 24/7 pilot monitoring works, including alert coverage, escalation, offline-agent handling and service limits.">
+<link rel="canonical" href="https://trintechdigitaldefense.github.io/monitoring-operations/">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#030a0e;--panel:#071a22;--text:#d8e5ec;--muted:#9aafbc;--line:rgba(0,229,255,.2);--accent:#00d8ef;--warn:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--warn);outline-offset:3px}
+.wrap{width:min(100% - 2rem,900px);margin:auto}.top{display:flex;justify-content:space-between;gap:1rem;padding:1.2rem 0;border-bottom:1px solid var(--line);font:.78rem 'Share Tech Mono',monospace}.top a{text-decoration:none}
+.eyebrow{margin:3rem 0 .5rem;color:var(--accent);font:.72rem 'Share Tech Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.08;margin:.3rem 0 1rem}h2{font-size:1.12rem;margin:0 0 .5rem}
+p,li{color:var(--muted)}.lead{max-width:740px;font-size:1.08rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem;margin:1.5rem 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.2rem;min-width:0}
+.notice{padding:1rem 1.2rem;border-left:3px solid var(--warn);background:rgba(255,209,102,.06);border-radius:4px;margin:1.5rem 0}
+footer{margin:3rem 0 0;padding:1.5rem 0;border-top:1px solid var(--line);font-size:.8rem}
+@media(max-width:520px){.top{flex-direction:column}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><a href="/">TRINTECH // DIGITAL DEFENSE</a><nav aria-label="Main navigation"><a href="/sentinel/">Sentinel</a> · <a href="/#pricing">Packages</a> · <a href="/trust/">Trust Centre</a></nav></header>
+<main>
+<p class="eyebrow">Managed defence // service operations</p><h1>SUPERVISED 24/7 MONITORING</h1>
+<p class="lead">Sentinel is pilot-ready for continuous automated monitoring on supported, always-on deployments. TrinTech supervises alert review and escalation under the coverage schedule agreed in writing for each client.</p>
+<div class="notice"><strong>Important distinction:</strong> Continuous automated monitoring is not the same as a staffed 24/7 Security Operations Centre. Human response is provided only during the coverage hours, by the named operators and within the acknowledgement targets recorded in the client agreement. No universal response SLA or prevention guarantee is implied.</div>
+<section><h2>How the service works</h2><div class="grid">
+<article class="card"><h2>1. Continuous collection</h2><p>Sentinel runs on a supported, always-on host and evaluates enabled monitoring modules. Coverage depends on host health, permissions, dependencies and the agreed asset scope.</p></article>
+<article class="card"><h2>2. Alert delivery</h2><p>Events are routed to approved channels and named primary/backup recipients. Delivery attempts and pending queue state are recorded; a provider acceptance is not proof a person read the alert.</p></article>
+<article class="card"><h2>3. Human supervision</h2><p>An authorised TrinTech operator validates and records alerts during the agreed coverage window. Response actions remain scoped and human-approved unless a separate written authority says otherwise.</p></article>
+</div></section>
+<section><h2>What every client schedule records</h2><ul>
+<li>Covered assets, monitoring host, supported OS and written authorisation.</li><li>TrinTech service owner and duty operator.</li><li>Primary and backup alert recipients, verified contact channels and client escalation contact.</li><li>Actual human coverage days/hours and timezone.</li><li>Critical acknowledgement target, high-severity review target and escalation if nobody acknowledges.</li><li>Agent-offline threshold, maintenance window and approved response actions.</li>
+</ul></section>
+<section><h2>If an agent goes offline</h2><p>The affected asset is marked <strong>telemetry degraded / unknown</strong>, not healthy. TrinTech records the last heartbeat and visibility gap, notifies the agreed recipients, opens an operational incident and verifies identity, service health, queued-event reconciliation and a fresh test event before restoring healthy status.</p></section>
+<section><h2>Other components</h2><p>Mirage deception is enabled only after the client's signed scope, port map, live probe, alert test and soak acceptance pass. CyberGuardian is a controlled human-gated pilot component; client response use remains disabled until its operational drills and site acceptance are approved.</p></section>
+<section><h2>Service limitations</h2><ul>
+<li>Sentinel is not a full enterprise SOC or a guarantee that every attack will be detected or prevented.</li><li>Third-party messaging services can fail or delay delivery.</li><li>Single-sensor deployment does not provide full-fleet endpoint coverage unless additional supported agents are enrolled.</li><li>Android/Termux environments may lack systemd and some Linux telemetry capabilities; suitability is checked per host.</li><li>Firewall changes, automatic blocking, isolation or process termination require separate written scope, recovery planning and approval.</li>
+</ul></section>
+<p>Read the <a href="https://github.com/trintechdigitaldefense/Sentinel/blob/main/docs/SUPERVISED_24X7_OPERATIONS.md">Sentinel operating standard</a> and contact <a href="mailto:trintechdigitaldefense@gmail.com">TrinTech Digital Defense</a> to scope a pilot.</p>
+</main><footer>© 2026 TrinTech Digital Defense · <a href="/">Home</a></footer></div></body></html>

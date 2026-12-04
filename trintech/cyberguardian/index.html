@@ -36,7 +36,7 @@ td{color:var(--muted)}
 <p style="font-family:var(--mono);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--purple)">// product.detail()</p>
 <h1>CyberGuardian</h1>
 <p class="lead">Detection coordination with human-approved response before isolate, kill, or block.</p>
-<span class="badge">Pilot control plane</span>
+<span class="badge">Controlled pilot · drill-gated</span>
 <span class="badge">Human-gated — Package 2</span>
 <div class="acts"><a class="primary" href="https://github.com/trintechdigitaldefense/cyberguardian" target="_blank" rel="noopener">GitHub</a><a class="secondary" href="/#pricing">Packages</a><a class="secondary" href="/#contact">Enquire</a></div>
 </header>
@@ -49,9 +49,9 @@ td{color:var(--muted)}
 <tr><td>Fleet / inventory</td><td>Implemented</td><td>Enrolled agent visibility</td></tr>
 <tr><td>Rollback isolate</td><td>Implemented</td><td>Undo path for isolate</td></tr>
 </tbody></table></section>
-<section class="sec"><h2>// deployment</h2><p>Hardened pilot: venv, credentials, prefer localhost (CG_HARDENED). Do not expose the control plane on the public internet without auth and network controls.</p></section>
-<section class="sec"><h2>// limitations</h2><ul><li>Not a full 24/7 enterprise SOC.</li><li>High-impact actions are human-gated.</li><li>Package 2 only.</li></ul>
-<div class="note">Authorised defensive use only. Confirm details against the repository before formal proposals.</div></section>
+<section class="sec"><h2>// deployment</h2><p>Hardened lab/pilot only: venv, unique credentials, Client Mode ON, private/localhost control plane. Client response use remains blocked until process crash, power loss, agent reconnect, storage failure, two-device/two-tenant isolation, audit backup/restore and rollback drills pass on the target topology.</p></section>
+<section class="sec"><h2>// limitations</h2><ul><li>Not a full 24/7 enterprise SOC.</li><li>High-impact actions are human-gated.</li><li>Package 2 response capability is conditional on completion of the operational drill matrix and signed site acceptance.</li><li>Not approved for client production response until those drills pass.</li></ul>
+<div class="note">Authorised defensive use only. CyberGuardian is a human-gated pilot control plane. Do not enable client production response or imply operational containment readiness until the <a href="https://github.com/trintechdigitaldefense/cyberguardian/blob/main/docs/OPERATIONAL_DRILL_GATES.md">operational drill matrix</a> is passed and reviewed.</div></section>
 <section class="sec"><h2>// related</h2><div class="acts"><a class="secondary" href="/trintech/">Products</a> <a class="secondary" href="/sentinel/">Sentinel</a> <a class="secondary" href="/#pricing">Pricing</a></div></section>
 </div>
 <footer style="padding:2rem;text-align:center;font-family:var(--mono);font-size:.7rem;color:var(--muted);border-top:1px solid var(--border)">© 2026 TrinTech Digital Defense · <a href="/" style="color:var(--muted)">Home</a></footer>

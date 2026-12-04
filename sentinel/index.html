@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sentinel — TrinTech Digital Defense</title>
-<meta name="description" content="Continuous host monitoring and early warning for Caribbean SMBs. Detect · Alert · Report.">
+<meta name="description" content="Pilot-ready supervised 24/7 host monitoring and early warning for Caribbean SMBs. Continuous automated monitoring with human alert review under an agreed coverage schedule. Detect · Alert · Report.">
 <link rel="canonical" href="https://trintechdigitaldefense.github.io/sentinel/">
 <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/tokens.css">
@@ -37,7 +37,7 @@ td{color:var(--muted)}
 <h1>Sentinel</h1>
 <p class="lead">Continuous host monitoring and early warning for Caribbean SMBs. Detect · Alert · Report.</p>
 <span class="badge">v3.16.x</span>
-<span class="badge">Pilot candidate</span>
+<span class="badge">Supervised 24/7 pilot-ready</span>
 <div class="acts"><a class="primary" href="https://github.com/trintechdigitaldefense/Sentinel" target="_blank" rel="noopener">GitHub</a><a class="secondary" href="/#pricing">Packages</a><a class="secondary" href="/#contact">Enquire</a></div>
 </header>
 <section class="sec"><h2>// capabilities</h2>
@@ -50,18 +50,19 @@ td{color:var(--muted)}
 <tr><td>SSH defense</td><td>Implemented</td><td>Brute-force oriented controls</td></tr>
 <tr><td>Client PDF reports</td><td>Implemented</td><td>Supervision workflow</td></tr>
 </tbody></table></section>
-<section class="sec"><h2>// deployment</h2><p>Single-sensor pilot recommended: one always-on Linux host (Termux acceptable for light pilots). Run setup, doctor, continuous protection. Weekly: doctor, PDF, review alerts. See GitHub README for CLI.</p></section>
+<section class="sec"><h2>// deployment</h2><p>Single-sensor pilot recommended: one supported always-on Linux host. Android/Termux may be used only for light pilots where required host capabilities are verified. Complete the client operating schedule, test alert delivery and offline recovery, and confirm the named recipients before go-live. See the GitHub operating standard for the acceptance evidence.</p></section>
 <section class="sec"><h2>// operational approach</h2>
-<p>The goal is to move from a successfully tested codebase toward a consistently reliable operational security tool. Sentinel’s initial three-day setup establishes a working baseline; it is the beginning of an ongoing operational process, not a claim of production certification.</p>
+<p>Sentinel is pilot-ready for supervised 24/7 monitoring on supported always-on deployments. The monitoring process can run continuously; human review and escalation are provided only within the client-specific coverage schedule agreed in writing. This is not a staffed 24/7 SOC or production certification.</p>
 <ol class="ops-steps">
 <li><strong>Day 1 — Establish the baseline</strong><p>Confirm installation health, permissions, canaries, monitoring and alert logging. Record what Sentinel considers normal.</p></li>
 <li><strong>Day 2 — Operate and observe</strong><p>Run monitoring cycles, examine alerts, distinguish expected activity from suspicious activity and correct false positives.</p></li>
-<li><strong>Day 3 — Operational readiness review</strong><p>Review detection results, service stability, reporting, recovery procedures and outstanding limitations.</p></li>
+<li><strong>Day 3 — Operational readiness review</strong><p>Review detection results, service stability, reporting, recovery procedures, alert receipt, offline-agent handling, named recipients and signed coverage schedule.</p></li>
 <li><strong>After Day 3 — Continuous improvement</strong><p>Operate within the supported capabilities of the current environment. Review findings, improve detections and strengthen controls as evidence becomes available.</p></li>
 </ol>
 </section>
-<section class="sec"><h2>// limitations</h2><ul><li>Pilot candidate until release checklist approved.</li><li>Single sensor ≠ full fleet without agents.</li><li>Behavioral hits are heuristics.</li></ul>
-<div class="note">Authorised defensive use only. Not a full enterprise SOC by itself. Confirm details against the repository before formal proposals.</div></section>
+<section class="sec"><h2>// supervised coverage model</h2><p>Each client engagement records a TrinTech service owner, primary and backup alert recipients, client escalation contact, actual human coverage hours, critical acknowledgement target, escalation timing, maintenance window and agent-offline threshold. Critical alerts use best-effort delivery to the approved primary channel and the configured backup path. A missed heartbeat marks the asset telemetry-degraded/unknown, not healthy. No universal human response SLA is implied.</p></section>
+<section class="sec"><h2>// limitations</h2><ul><li>Controlled pilot scope only; production release and certification remain separate approval gates.</li><li>Single sensor ≠ full fleet without agents.</li><li>Behavioral hits are heuristics.</li></ul>
+<div class="note">Authorised defensive use only. Sentinel is pilot-ready for supervised 24/7 automated monitoring, not a staffed 24/7 SOC. Human review windows, primary/backup recipients, acknowledgement targets and escalation must be agreed per client. Continuous telemetry does not guarantee prevention or third-party message delivery. See <a href="/monitoring-operations/">Monitoring Operations</a> and the <a href="https://github.com/trintechdigitaldefense/Sentinel/blob/main/docs/SUPERVISED_24X7_OPERATIONS.md">operating standard</a>.</div></section>
 <section class="sec"><h2>// related</h2><div class="acts"><a class="secondary" href="/trintech/">Products</a> <a class="secondary" href="/trintech/mirage/">Mirage</a> <a class="secondary" href="/#pricing">Pricing</a></div></section>
 </div>
 <footer style="padding:2rem;text-align:center;font-family:var(--mono);font-size:.7rem;color:var(--muted);border-top:1px solid var(--border)">© 2026 TrinTech Digital Defense · <a href="/" style="color:var(--muted)">Home</a></footer>

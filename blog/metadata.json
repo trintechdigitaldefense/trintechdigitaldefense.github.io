@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "android-security-2026",
+      "title": "Android Security in 2026: Zero-Click Exploits, Enterprise Mobile Risk, and What T&T Businesses Need to Know",
+      "date": "2026-12-09",
+      "category": "Android Security / Threat Analysis",
+      "tags": [
+        "android",
+        "mobile security",
+        "zero-click",
+        "enterprise mobile",
+        "CVE",
+        "MASVS",
+        "Trinidad"
+      ],
+      "word_count": 2945,
+      "url": "https://trintechdigitaldefense.github.io/blog/android-security-2026",
+      "image": "https://trintechdigitaldefense.github.io/images/android-security-2026.png"
+    },
+    {
       "slug": "ransomware-statistics-2026",
       "title": "Ransomware in 2026: The Numbers Behind the Extortion Economy",
       "date": "2026-12-02",

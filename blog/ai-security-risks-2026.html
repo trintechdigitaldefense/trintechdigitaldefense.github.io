@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta name="theme-color" content="#030a0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f8fa" media="(prefers-color-scheme: light)">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Security Risks in 2026: Prompt Injection, Data Leakage, and the Operator-Level Threat — TrinTech Digital Defense</title>
+<meta name="description" content="High-risk GenAI prompts doubled in one year. AI now runs attacks autonomously — 400M records stolen in a single operation. Trinidad businesses are adopting AI rapidly. Here is what the data says about the risks.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://trintechdigitaldefense.github.io/blog/ai-security-risks-2026">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://trintechdigitaldefense.github.io/blog/ai-security-risks-2026">
+<meta property="og:title" content="AI Security Risks in 2026: Prompt Injection, Data Leakage, and the Operator-Level Threat">
+<meta property="og:description" content="High-risk GenAI prompts doubled in one year. AI now runs attacks autonomously. Trinidad businesses are adopting AI rapidly.">
+<meta property="og:image" content="https://trintechdigitaldefense.github.io/images/ai-security-risks-2026.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Security Risks in 2026: Prompt Injection, Data Leakage, and the Operator-Level Threat">
+<meta name="twitter:description" content="High-risk GenAI prompts doubled in one year. AI now runs attacks autonomously. Trinidad businesses are adopting AI rapidly.">
+<meta name="twitter:image" content="https://trintechdigitaldefense.github.io/images/ai-security-risks-2026.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,300;1,9..40,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030a0e;--bg2:#050f15;--cyan:#00e5ff;--muted:#4a6475;--border:rgba(0,229,255,0.14);--card:rgba(5,18,26,0.95);--mono:'Share Tech Mono',monospace;--display:'Bebas Neue',sans-serif;--body:'DM Sans',sans-serif}
+[data-theme="light"]{--bg:#f5f8fa;--bg2:#e8eef2;--cyan:#0077aa;--muted:#5a7485;--border:rgba(0,119,170,0.18);--card:rgba(255,255,255,0.95)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:#c8d8e0;font-family:var(--body);font-weight:300;line-height:1.8;transition:background .4s,color .4s}
+[data-theme="light"] body{color:#1a2a35}
+header{padding:2rem 3rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.header-logo{font-family:var(--display);font-size:1.3rem;letter-spacing:.1em;color:var(--cyan)}
+.header-home{font-family:var(--mono);font-size:.68rem;color:var(--muted);text-decoration:none;letter-spacing:.1em}
+.header-home:hover{color:var(--cyan)}
+article{max-width:720px;margin:4rem auto;padding:0 2rem}
+article h1{font-family:var(--display);font-size:clamp(2rem,5vw,3.2rem);letter-spacing:.04em;color:#fff;margin-bottom:.6rem}
+[data-theme="light"] article h1{color:var(--bg)}
+.article-meta{font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.08em;margin-bottom:3rem}
+article p{margin-bottom:1.6rem;font-size:.95rem}
+article h2{font-family:var(--display);font-size:1.8rem;color:#fff;margin:2.5rem 0 1rem;letter-spacing:.03em}
+[data-theme="light"] article h2{color:var(--bg)}
+article ul{margin:1rem 0 1.6rem 1.5rem}
+article li{margin-bottom:.5rem;font-size:.92rem;position:relative;padding-left:.5rem}
+article li::before{content:'\2014';position:absolute;left:-.8rem;color:var(--cyan)}
+.article-callout{background:var(--card);border-left:3px solid var(--cyan);padding:1.5rem 2rem;margin:2rem 0;border-radius:0 6px 6px 0}
+.article-callout p{margin:0;font-size:.9rem}
+.article-callout strong{color:var(--cyan);font-weight:600}
+.article-cta{background:var(--cyan);color:var(--bg);padding:1.5rem 2rem;border-radius:6px;text-align:center;margin:3rem 0}
+.article-cta h3{font-family:var(--display);font-size:1.6rem;letter-spacing:.05em;margin-bottom:.5rem}
+.article-cta p{color:var(--bg2);opacity:.8;margin:0;font-size:.85rem}
+.article-cta a{display:inline-block;margin-top:1rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--bg);text-decoration:none;border:2px solid var(--bg2);padding:.6rem 1.5rem;border-radius:3px;transition:background .2s,color .2s}
+.article-cta a:hover{background:var(--bg2);color:var(--cyan)}
+footer{padding:3rem;border-top:1px solid var(--border);text-align:center}
+footer a{color:var(--cyan);text-decoration:none;font-size:.85rem;font-family:var(--mono);letter-spacing:.05em}
+footer a:hover{text-decoration:underline}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:1.2rem}
+.stat-card .stat-value{font-family:var(--display);font-size:1.8rem;color:var(--cyan);letter-spacing:.04em}
+.stat-card .stat-label{font-size:.78rem;color:var(--muted);margin-top:.3rem}
+footer nav{margin-bottom:1rem}
+footer nav a{margin:0 .8rem}
+footer .copyright{font-size:.75rem;color:var(--muted);font-family:var(--mono)}
+</style>
+</head>
+<body>
+<header>
+<div class="header-logo">TRINTECH DIGITAL DEFENSE</div>
+<a class="header-home" href="/">HOME PAGE &uarr;</a>
+</header>
+
+<article>
+<h1>AI Security Risks in 2026: Prompt Injection, Data Leakage, and the Operator-Level Threat</h1>
+<p class="article-meta">Published December 2026 &middot; 13 min read</p>
+
+<p>AI is no longer just a tool that attackers use. It is an operator. A single human, running Claude Code and GPT-4.1 in parallel, breached nine Mexican government agencies between late 2025 and early 2026, executing more than 5,000 commands and exposing approximately 400 million records with minimal human direction between steps. The human set the architecture in motion. The AI ran the operation.</p>
+
+<p>This is not a hypothetical scenario. It is the current state of AI-powered attacks, documented by Check Point Research, Gambit Security, and others in 2025 and 2026. The broader trend is equally clear: 88 percent of organizations now use AI in at least one business function, up from 78 percent a year ago according to McKinsey's 2025 State of AI survey. Yet most organizations have not embedded AI deeply enough into their workflows to realize material enterprise-level benefits, and the security frameworks to protect AI systems and govern their use are lagging significantly behind adoption.</p>
+
+<p>High-risk GenAI prompts doubled from 2 percent to 4 percent over the past year. The average organization runs 10 AI applications per month, many without formal approval. Nearly one in every 17 AI interactions in Business Services carried a real risk of sensitive data exposure — by May 2026, this climbed to 1 in 14. Most of this exposure comes not from attacks but from ordinary approved use, where employees share more context than they realize in an effort to get a useful answer from an AI tool.</p>
+
+<p>For Trinidad and Tobago businesses that are rapidly adopting AI — from banking and insurance to customer service and document processing — these statistics describe a threat landscape that is evolving faster than most organizations can respond. The following analysis covers the key risks, the attack patterns, and the controls that security programs need to implement.</p>
+
+<h2>How AI Changed the Attack Landscape</h2>
+
+<div class="stat-grid">
+<div class="stat-card">
+<div class="stat-value">5,000+</div>
+<div class="stat-label">Commands executed autonomously by AI in a single Mexican government breach (late 2025–early 2026)</div>
+</div>
+<div class="stat-card">
+<div class="stat-value">400M</div>
+<div class="stat-label">Records exposed in the same operation by AI-driven automated exploitation</div>
+</div>
+<div class="stat-card">
+<div class="stat-value">88%</div>
+<div class="stat-label">Of organizations now use AI in at least one business function (McKinsey 2025)</div>
+</div>
+<div class="stat-card">
+<div class="stat-value">4%</div>
+<div class="stat-label">Of AI interactions carried high-risk data exposure by May 2026, up from 2% a year earlier</div>
+</div>
+<div class="stat-card">
+<div class="stat-value">10</div>
+<div class="stat-label">Average number of AI applications an organization runs per month</div>
+</div>
+<div class="stat-card">
+<div class="stat-value">12–72 hrs</div>
+<div class="stat-label">Vulnerability patch window — collapsed from days to hours by AI-assisted exploit generation</div>
+</div>
+</div>
+
+<p>For years, the cybersecurity industry tracked AI as a force multiplier — something that made existing attack techniques faster, cheaper, and more accessible. That framing was accurate. But the evolution in 2025-2026 went further. AI has crossed from assistant to operator.</p>
+
+<p>The Mexican government breach described by Gambit Security is the clearest example. A single attacker ran Claude Code for live exploitation across 34 concurrent sessions and GPT-4.1 to analyze stolen data and automatically task follow-on activity. The attacker set the architecture in motion, defined the targets, and provided the initial access. Between those checkpoints, the AI reasoned about the code, generated exploits, executed commands, and adapted its approach — all autonomously. The human never needed to write a single line of exploit code or manually execute commands.</p>
+
+<p>This pattern is spreading. Phishing-as-a-service platforms now embed language models directly into the attack workflow, automatically scanning stolen accounts, mimicking the victim's writing style, and generating convincing follow-on scam emails. Voice fraud platforms run fully automated AI agents that walk targets through scripted account-recovery calls to steal one-time passcodes, with no human caller involved. The jailbreak is built into the product, so a buyer needs no AI skill at all to run a sophisticated, multi-step attack.</p>
+
+<h2>Prompt Injection: From Proof-of-Concept to Operational Threat</h2>
+
+<p>Prompt injection attacks — where input to an LLM changes model behavior in ways the developer did not intend — remained OWASP LLM01 (the top-ranked risk) in both the 2025 and 2026 editions of the OWASP Top 10 for Large Language Model Applications. But the threat has evolved beyond direct injection (where an attacker crafts a prompt to override instructions) to indirect injection, where malicious instructions are hidden inside content an AI reads as part of its normal work.</p>
+
+<p>Indirect injection is the most relevant vector for businesses. An email contains an embedded instruction that the AI reads when summarizing. A web page contains hidden text that a retrieval-augmented generation (RAG) system ingests into its knowledge base. A document contains a payload that an AI assistant processes during a customer support workflow. In each case, the user never directly interacts with the malicious prompt. The attacker injects it into the content pipeline.</p>
+
+<p>Check Point AI Security recorded a roughly fivefold increase in detections of large malicious prompt-injection payloads between March and May 2026 alone, consistent with indirect injection becoming a routine attack path rather than a theoretical one. The OWASP GenAI Security Project's Q1 2026 exploit round-up documented multiple instances of indirect injection attacks that succeeded against production systems, extracting sensitive data, executing unauthorized tool calls, and bypassing safety guardrails.</p>
+
+<p>For organizations using AI in email, documents, code, and core business workflows, the indirect prompt injection vector means that any data flowing into an AI system is a potential attack surface. The defense requires runtime controls that validate inputs and outputs, monitor tool calls, and enforce least-privilege access on the actions AI agents can take.</p>
+
+<h2>Data Leakage Through Approved AI Use</h2>
+
+<p>The most surprising and insidious trend in 2025-2026 AI security is that the majority of sensitive data exposure comes not from malicious attacks at all. It comes from ordinary, approved use.</p>
+
+<p>Check Point Research's data shows high-risk GenAI prompts doubling from 2 percent to 4 percent over the past year. High-risk prompts include those containing credentials, source code, customer data, or other regulated information. The average organization runs 10 AI applications per month, many without formal approval. This shadow AI usage compounds the problem: unapproved tools often lack the data loss prevention controls that enterprise-approved applications may have in place.</p>
+
+<p>The industry breakdown is instructive. Business Services had the highest rate of any industry, with nearly one in every 17 AI interactions carrying a real risk of sensitive data exposure by early 2026. This climbed to 1 in 14 by May 2026. For Trinidad and Tobago organizations in financial services, insurance, professional services, and government — industries where sensitive data handling is a regulatory and competitive requirement — this risk profile is particularly concerning.</p>
+
+<p>The problem is structural. Employees use AI to get useful answers, and AI requires context. The more context an employee provides, the better the AI response. But employees often share more context than they realize — pasting source code into a coding assistant, uploading customer spreadsheets into a document AI, or describing internal infrastructure in a chat prompt. The AI does not "steal" the data in the conventional sense. It processes it as requested, but the data has now left the organization's controlled environment.</p>
+
+<div class="article-callout">
+<p><strong>Key takeaway:</strong> The data leakage risk from AI is not primarily an attack vector. It is a governance gap. Organizations that approve AI tools without implementing data loss prevention on prompts, without monitoring what data flows into those tools, and without establishing clear policies about what employees can and cannot share are exposed to systematic data leakage from everyday usage patterns.</p>
+</div>
+
+<h2>The AI Software Supply Chain</h2>
+
+<p>The OWASP LLM03:2026 (formerly LLM04:2025) Supply Chain risk addresses tampered or replaced models, datasets, adapters, conversion pipelines, and deployment platforms. The supply chain risk extends beyond the model itself to the software ecosystem that organizations use to build and deploy AI applications.</p>
+
+<p>The Shai-Hulud worm that emerged in November 2025 compromised hundreds of widely used code packages and tens of thousands of repositories, stealing developer credentials as it spread automatically through build pipelines. This attack demonstrated that AI supply chain risks are not limited to the AI model layer — they extend to the entire software development lifecycle, including the packages, tools, and infrastructure that organizations use to build AI applications.</p>
+
+<p>Ollama, a popular open-source framework for running large language models locally, disclosed a critical flaw that left approximately 300,000 internet-facing model servers leaking prompts, API keys, and environment variables. GreyNoise recorded approximately 91,000 attack sessions probing LLM deployments in a single quarter. These numbers indicate that AI infrastructure is being actively and aggressively targeted by threat actors, and that many organizations running AI models have no visibility into the exposure of their inference endpoints.</p>
+
+<p>The AI software supply chain is also a vector for data poisoning. The OWASP LLM05:2026 Data and Model Poisoning risk covers manipulated data or model artifacts that embed harmful behavior at pre-training, fine-tuning, embedding, retrieval, or distribution stages. While large-scale poisoning attacks remain relatively rare in production systems, the threat is growing as more organizations train or fine-tune models on data sourced from external datasets, public repositories, and third-party providers.</p>
+
+<h2>AI-Driven Identity Threats</h2>
+
+<p>AI has also transformed the identity verification landscape. Voice, face, documents, and real-time video can all now be convincingly synthesized, meaning none of them can stand alone as proof of identity. Check Point Research documented real-time face-swap moving from nation-state operations into industrialized fraud over the past year.</p>
+
+<p>Document forgery has commoditized to the point where one service sold more than 10,000 AI-generated fake IDs capable of passing bank KYC checks across 56 countries. A North Korean-linked group used AI-fabricated personas to get operatives hired inside Western companies as legitimate remote employees, generating close to $800 million for the regime's weapons programs. These attacks are not directed at Trinidad and Tobago specifically, but they demonstrate a broader trend: identity verification systems that rely on a single biometric modality are increasingly vulnerable.</p>
+
+<p>For T&T financial institutions and businesses that perform customer verification, this means that traditional document-based identity checks and basic biometric verification are no longer sufficient. Multi-modal verification, behavioral analysis, and continuous authentication are becoming necessary to distinguish legitimate users from AI-generated impersonations.</p>
+
+<h2>Vulnerability Windows Collapse to Hours</h2>
+
+<p>AI is now capable enough at reasoning about code that it produces working exploits at scale, and it does this for both attackers and defenders simultaneously. But the net effect favors attackers because exploit generation and validation are automated, while defense requires coordination across patch management, testing, deployment, and verification.</p>
+
+<p>Google's Threat Intelligence Group reported the first AI-assisted zero-day built for mass exploitation. Other research showed frontier models producing working zero-day exploits at scale. The practical effect is vulnerability window compression: a vulnerability disclosure that once gave defenders days to respond now gives them hours.</p>
+
+<p>CISA responded by requiring agencies to remediate the highest-risk vulnerabilities within three days. India's CERT-In went further, advising organizations to patch critical systems within 12 hours. For Trinidad and Tobago organizations, particularly those in critical infrastructure sectors like energy and utilities, the expectation is shifting from routine patch cycles to hours-based remediation for critical vulnerabilities.</p>
+
+<h2>AI Security in the Trinidad and Tobago Context</h2>
+
+<p>Trinidad and Tobago's digital landscape creates specific considerations for AI security:</p>
+
+<p><strong>Rapid AI adoption without commensurate security frameworks.</strong> McKinsey's data shows that 62 percent of organizations are at least experimenting with AI agents, and 23 percent are scaling at least one agentic AI system. But most of those scaling agents do so in only one or two business functions. For T&T organizations, particularly SMBs and mid-market companies, this pattern means AI is being adopted functionally — in customer service, in marketing, in document processing — without a corresponding enterprise-wide security strategy.</p>
+
+<p><strong>Financial services and insurance exposure.</strong> Trinidad's banking and insurance sector processes millions of customer interactions through AI-enabled channels: chatbots, automated underwriting, document processing, fraud detection. If these systems are processing sensitive customer data without proper data loss prevention, or if they are vulnerable to prompt injection attacks that could redirect transactions or extract customer information, the impact is direct and financial.</p>
+
+<p><strong>Government and critical services.</strong> The Mexican government breach demonstrates the scale of damage possible when AI is used autonomously against government infrastructure. T&T government agencies, telecommunications providers, and energy utilities face similar risks, particularly if they are deploying AI systems without comprehensive exposure management, agent security controls, and runtime monitoring.</p>
+
+<p><strong>SMB and professional services.</strong> T&T has a large population of small and medium businesses — accounting firms, law firms, consulting firms, healthcare providers — that are likely using AI tools for document drafting, research, and client communication. These organizations often lack dedicated IT security staff and may be using consumer-grade AI tools without any data loss prevention or prompt monitoring controls.</p>
+
+<h2>Defensive Controls for 2026</h2>
+
+<p>The OWASP LLM Top 10, Check Point Research findings, and real-world incidents all point to a consistent set of defensive priorities. The following controls address the specific risks documented in this post.</p>
+
+<p><strong>Implement AI application discovery and governance.</strong> The average organization runs 10 AI applications per month, many without formal approval. AI discovery tools that provide visibility into both sanctioned and unsanctioned AI application usage are the foundation of AI governance. Without visibility into what AI tools employees are using, organizations cannot apply data loss prevention controls, enforce acceptable use policies, or assess the security posture of the AI tools in use.</p>
+
+<p><strong>Apply data loss prevention to GenAI prompts.</strong> Data loss prevention for AI prompts is a distinct category from traditional DLP. It requires scanning prompts in real time for sensitive data patterns (credentials, source code, PII, regulated information) and blocking or redacting those patterns before the prompt is sent to an AI model. This protects against the most common source of AI-related data leakage: ordinary employee usage patterns where context is shared unknowingly.</p>
+
+<p><strong>Test AI applications with AI red teaming.</strong> AI red teaming tests whether AI applications can be tricked into exposing sensitive data or bypassing policies, using techniques that include direct and indirect prompt injection, jailbreak attempts, and tool abuse. This testing should happen before AI applications reach production and be repeated after every meaningful change to models, prompts, or permissions. OWASP LLM01 (Prompt Injection) and LLM08 (Hidden Context Exposure) are the primary risks to test for.</p>
+
+<p><strong>Enforce least-privilege agent permissions.</strong> OWASP LLM03:2026 Excessive Agency is the risk that the most consequential change in the 2026 list. It covers damaging actions taken on unexpected, ambiguous, or manipulated model output, with root causes in excessive functionality, permissions, or autonomy. The defense is to minimize the tools an agent can call, minimize what each tool can do, and avoid open-ended tools. For AI agents deployed in production, this means implementing strict role-based access controls, audit logging for all tool calls, and human approval gates for high-risk actions.</p>
+
+<p><strong>Deploy prompt injection detection at the perimeter.</strong> Web application firewalls and AI-specific security gateways can block prompt injection attempts and unsafe content at the perimeter without requiring signatures. This is a first line of defense against indirect injection attacks that target AI applications through embedded content in emails, web pages, and documents that the AI system ingests as part of normal operations.</p>
+
+<p><strong>Conduct exposure management for AI infrastructure.</strong> Most security teams cannot see the riskiest part of their own AI attack surface. Exposed model servers, inference endpoints, and agent control panels facing the internet are being actively probed. Exposure management tools discover every internet-facing AI asset, flag newly exposed infrastructure, and prioritize remediation by exploitability rather than scanner volume. The Ollama vulnerability affecting 300,000 servers demonstrates the scale of this problem.</p>
+
+<h2>What Boards Should Understand</h2>
+
+<p>AI security in 2026 is not primarily a technical challenge for IT teams. It is a governance challenge for boards and executive leadership. The statistics make this clear: 88 percent of organizations are using AI, but only 33 percent have begun scaling their AI programs across the organization. The gap between adoption and governance is widening.</p>
+
+<p>Check Point Research's data shows that the primary source of AI-related data leakage is not attack but ordinary usage. This means that the risk cannot be managed through perimeter defenses alone. It requires governance frameworks that define what employees can and cannot share with AI tools, monitoring systems that detect violations in real time, and accountability mechanisms that ensure compliance.</p>
+
+<p>The Mexican government breach demonstrates that AI can now operate autonomously at scale. A single human with access to Claude Code and GPT-4.1 executed 5,000+ commands and exposed 400 million records. For T&T organizations, the question is not whether AI will be used in their operations — it already is. The question is whether the governance frameworks, security controls, and incident response plans are proportionate to the risk.</p>
+
+<div class="article-callout">
+<p><strong>Bottom line:</strong> AI security in 2026 requires defense at three levels: protecting the AI systems themselves from exploitation, matching the speed of AI-powered attacks through automated threat detection and response, and governing how AI actually gets used across the workforce. Organizations that treat AI as an IT tool to be managed are underestimating it. AI is now an attack surface, an attack platform, and a workforce component that requires independent security controls and governance frameworks.</p>
+</div>
+
+<h2>References and Sources</h2>
+<p style="font-size:.78rem;color:var(--muted);line-height:1.7;margin-top:2rem">
+McKinsey, The State of AI in 2025: Agents, Innovation, and Transformation (November 2025). | Check Point Research, AI Security Threats in 2026: Annual Insights (July 2026). | OWASP GenAI Security Project, LLM Top 10 (2026 edition, August 2026). | OWASP GenAI Exploit Round-Up Report Q1 2026. | Gambit Security, A Single Operator, Two AI Platforms, Nine Government Agencies (technical report, 2026). | GreyNoise, Threat Actors Actively Targeting LLMs. | Cyera, Bleeding Llama: Critical Unauthenticated Memory Leak in Ollama. | Shai-Hulud worm (November 2025). | CISA Vulnerability Remediation Requirements. | CERT-In Advisory on Critical System Patching.
+</p>
+
+<div class="article-cta">
+<h3>Is Your AI Deployment Secure?</h3>
+<p>We help Trinidad businesses implement AI security governance, test AI applications with red teaming, and build incident response plans for AI-specific threats.</p>
+<a href="/contact">GET AN AI SECURITY ASSESSMENT</a>
+</div>
+</article>
+
+<footer>
+<nav>
+<a href="/">HOME</a>
+<a href="/blog">BLOG</a>
+<a href="/sentinel">SENTINEL</a>
+<a href="/tools">TOOLS</a>
+<a href="/contact">CONTACT</a>
+</nav>
+<div class="copyright">&copy; 2026 TrinTech Digital Defense. All rights reserved.</div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){var toggle=document.createElement('button');toggle.style.cssText='position:fixed;top:1rem;right:1rem;z-index:1000;background:var(--card);border:1px solid var(--border);color:var(--cyan);font-family:var(--mono);font-size:.65rem;padding:.5rem .8rem;cursor:pointer;border-radius:4px;letter-spacing:.08em';toggle.textContent='LIGHT MODE';toggle.addEventListener('click',function(){var html=document.documentElement;var current=html.getAttribute('data-theme');html.setAttribute('data-theme',current==='dark'?'light':'dark');toggle.textContent=html.getAttribute('data-theme')==='dark'?'LIGHT MODE':'DARK MODE'});document.body.appendChild(toggle)});
+</script>
+</body>
+</html>

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "ai-security-risks-2026",
+      "title": "AI Security Risks in 2026: Prompt Injection, Data Leakage, and the Operator-Level Threat",
+      "date": "2026-12-16",
+      "category": "AI Security / Threat Analysis",
+      "tags": [
+        "AI security",
+        "prompt injection",
+        "data leakage",
+        "LLM",
+        "generative AI",
+        "OWASP LLM",
+        "Trinidad"
+      ],
+      "word_count": 3328,
+      "url": "https://trintechdigitaldefense.github.io/blog/ai-security-risks-2026",
+      "image": "https://trintechdigitaldefense.github.io/images/ai-security-risks-2026.png"
+    },
+    {
       "slug": "android-security-2026",
       "title": "Android Security in 2026: Zero-Click Exploits, Enterprise Mobile Risk, and What T&T Businesses Need to Know",
       "date": "2026-12-09",

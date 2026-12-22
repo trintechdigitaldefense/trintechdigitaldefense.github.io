@@ -32,17 +32,20 @@
 .card strong{display:block;color:var(--text);margin-bottom:.3rem}
 .msg{border-left:3px solid var(--cyan);padding:.2rem 0 .2rem 1rem;color:var(--text);font-size:1.15rem;max-width:38rem}
 .ctas{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
+.hc-top nav{position:static;width:auto;display:flex;flex-wrap:wrap;gap:.75rem;padding:0;background:transparent;backdrop-filter:none;border:0}
+@media(max-width:560px){.hc-top{align-items:flex-start;flex-wrap:wrap}}
+[data-theme="light"] .hc-top{background:rgba(245,248,250,.97)}
 </style>
 </head>
 <body>
-<div class="hc-top">
+<header class="hc-top">
   <a class="brand" href="/">TRINTECH <span>// health check</span></a>
-  <div>
+  <nav aria-label="Page navigation">
     <a href="/#pricing">Pricing</a>
     <a href="/about/">About</a>
     <a href="/#contact">Contact</a>
-  </div>
-</div>
+  </nav>
+</header>
 <main class="hc">
   <p style="font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--purple)">// entry service · Trinidad & Tobago</p>
   <h1>BUSINESS CYBER<br>HEALTH CHECK</h1>

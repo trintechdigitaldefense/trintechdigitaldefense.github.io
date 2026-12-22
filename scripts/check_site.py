@@ -70,7 +70,7 @@ class PageParser(HTMLParser):
 blog_index = ROOT / "blog" / "index.html"
 if blog_index.is_file():
     blog_index_text = blog_index.read_text(encoding="utf-8")
-    if '<link rel="canonical" href="https://trintechdigitaldefense.github.io/blog/">' not in blog_index_text:
+    if '<link rel="canonical" href="https://trintechdigitaldefense.github.io/blog/"' not in blog_index_text:
         ERRORS.append("blog index is missing its canonical URL")
 
 product_centre = ROOT / "trintech" / "index.html"

@@ -76,6 +76,12 @@ def resolve_local_url(source: Path, raw_url: str) -> tuple[Path | None, str]:
         target = source.parent / path
     if target.is_dir():
         target = target / "index.html"
+    # GitHub Pages/Jekyll serves a .html page at both /page.html and /page.
+    # Resolve that clean-URL form before reporting a missing local target.
+    if not target.exists() and target.suffix == "":
+        html_target = target.with_suffix(".html")
+        if html_target.is_file():
+            target = html_target
     return target.resolve(), unquote(parts.fragment)
 
 

@@ -30,11 +30,12 @@ td{color:var(--muted)}
 .acts a{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:.7rem 1.1rem;border-radius:3px}
 .primary{background:var(--cyan);color:#000}.secondary{border:1px solid var(--border);color:var(--cyan)}
 .ops-steps{padding-left:1.3rem;margin:.8rem 0 0}.ops-steps li{padding:.35rem 0 .65rem .25rem;color:var(--cyan);font-family:var(--mono);font-size:.82rem}.ops-steps strong{font-weight:600}.ops-steps li p{margin:.35rem 0 0;font-family:var(--sans, sans-serif);color:var(--muted);font-size:.92rem;line-height:1.6}\n.note{margin-top:1rem;padding:1rem;border:1px solid var(--border);border-radius:6px;background:rgba(0,229,255,.06);font-size:.85rem;color:var(--muted)}
+[data-theme="light"] .top{background:rgba(245,248,250,.97)}
 </style>
 </head>
 <body>
-<div class="top"><a class="b" href="/">TRINTECH <span>// sentinel</span></a><div><a href="/trintech/">Products</a><a href="/#pricing">Pricing</a><a href="/#contact">Contact</a></div></div>
-<div class="pp">
+<header class="top"><a class="b" href="/">TRINTECH <span>// sentinel</span></a><nav aria-label="Page navigation"><a href="/trintech/">Products</a><a href="/#pricing">Pricing</a><a href="/#contact">Contact</a></nav></header>
+<main class="pp">
 <header>
 <p style="font-family:var(--mono);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--purple)">// product.detail()</p>
 <h1>Sentinel</h1>
@@ -68,6 +69,6 @@ td{color:var(--muted)}
 <section class="sec"><h2>// limitations</h2><ul><li>Controlled pilot scope only; production release and certification remain separate approval gates.</li><li>Single sensor ≠ full fleet without agents; monitoring is not a substitute for preventive controls or recovery capability.</li><li>Behavioral hits are heuristics.</li></ul>
 <div class="note">Authorised defensive use only. Sentinel is pilot-ready for supervised 24/7 automated monitoring, not a staffed 24/7 SOC. Human review windows, primary/backup recipients, acknowledgement targets and escalation must be agreed per client. Continuous telemetry does not guarantee prevention or third-party message delivery. See <a href="/monitoring-operations/">Monitoring Operations</a> and the <a href="https://github.com/trintechdigitaldefense/Sentinel/blob/main/docs/SUPERVISED_24X7_OPERATIONS.md">operating standard</a>.</div></section>
 <section class="sec"><h2>// related</h2><div class="acts"><a class="secondary" href="/trintech/">Products</a> <a class="secondary" href="/trintech/mirage/">Mirage</a> <a class="secondary" href="/#pricing">Pricing</a></div></section>
-</div>
+</main>
 <footer style="padding:2rem;text-align:center;font-family:var(--mono);font-size:.7rem;color:var(--muted);border-top:1px solid var(--border)">© 2026 TrinTech Digital Defense · <a href="/" style="color:var(--muted)">Home</a></footer>
 </body></html>

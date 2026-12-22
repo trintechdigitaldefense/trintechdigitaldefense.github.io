@@ -1,5 +1,6 @@
-# Security headers for GitHub Pages via Caddy reverse proxy
-# These are set in the Caddyfile to avoid needing per-page headers
-
-# Note: GitHub Pages doesn't support headers natively,
-# but Caddy reverse proxy can add them.
+# NOTE: GitHub Pages does not interpret this file as HTTP response-header configuration.
+# No HSTS, CSP, X-Content-Type-Options, Referrer-Policy, or Permissions-Policy
+# headers are enabled by this file. Configure them at a supported CDN/edge
+# proxy or hosting provider, then verify the live production response.
+# See docs/SECURITY_HEADERS.md for the 2026-12-22 production observation
+# and the required deployment decision. Do not claim these headers are active.

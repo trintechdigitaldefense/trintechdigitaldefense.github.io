@@ -8,15 +8,19 @@ Last checked: 22 December 2026. Production URL: https://trintechdigitaldefense.g
 
 The homepage returned HTTP 200 over HTTPS, and the browser reported a valid TLS certificate. Plain HTTP redirected to HTTPS.
 
-The observed response did **not** include:
+HSTS was **inconsistent by route** during the live check:
 
-- `Strict-Transport-Security` (HSTS)
+- Present as `Strict-Transport-Security: max-age=31556952` on `/health-check/`, `/sentinel/`, `/monitoring-operations/`, `/trintech/`, `/safety/`, and `/blog/`.
+- Absent on the homepage `/`, `/trust/`, and `/style.css`.
+
+The following headers were absent on all checked routes:
+
 - `Content-Security-Policy` (CSP)
 - `X-Content-Type-Options`
 - `Referrer-Policy`
 - `Permissions-Policy`
 
-The response identified GitHub Pages as the origin service with a Fastly/Varnish delivery hop. That is not evidence that TrinTech has configured a managed edge policy.
+The responses identified GitHub Pages as the origin service with a Fastly/Varnish delivery hop. The route-specific HSTS result is not evidence that TrinTech has configured a managed edge policy; it must be made consistent and independently verified.
 
 ## Important hosting limitation
 
@@ -37,7 +41,7 @@ The public `github.io` hostname itself cannot be placed behind TrinTech-controll
 
 Review and test these controls before enabling them in production:
 
-- HSTS with a conservative initial max-age; only consider `includeSubDomains` or preload after every affected hostname is confirmed HTTPS-only.
+- Normalize HSTS across every route and verify the provider/edge configuration. The observed max-age was `31556952` on some routes but absent on others; only consider `includeSubDomains` or preload after every affected hostname is confirmed HTTPS-only.
 - `X-Content-Type-Options: nosniff`.
 - `Referrer-Policy: strict-origin-when-cross-origin` (or a stricter policy if business workflows permit).
 - `Permissions-Policy: camera=(), microphone=(), geolocation=()` for this brochure site.

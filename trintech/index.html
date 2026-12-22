@@ -52,10 +52,11 @@ body{padding-top:0}
 .site-top nav a{color:var(--muted);text-decoration:none}
 .site-top nav a:hover{color:var(--cyan)}
 @media(max-width:600px){.pc-compare{font-size:.72rem}.site-top nav{display:none}}
+[data-theme="light"] .site-top{background:rgba(245,248,250,.97)}
 </style>
 </head>
 <body>
-<div class="site-top">
+<header class="site-top">
   <a class="brand" href="/">TRINTECH <span>// products</span></a>
   <nav aria-label="Product centre">
     <a href="/">Home</a>
@@ -65,9 +66,9 @@ body{padding-top:0}
     <a href="/#pricing">Pricing</a>
     <a href="/#contact">Contact</a>
   </nav>
-</div>
+</header>
 
-<div class="pc-wrap">
+<main class="pc-wrap">
   <header class="pc-hero">
     <p class="s-tag">// product.ecosystem()</p>
     <h1>PRODUCT CENTRE</h1>
@@ -209,7 +210,7 @@ body{padding-top:0}
     <a class="btn-cyan" href="/#pricing">View pricing</a>
     <a class="btn-outline" href="/#contact" style="margin-left:.75rem">Contact</a>
   </div>
-</div>
+</main>
 
 <footer class="site-footer" style="padding:2rem;text-align:center;font-family:var(--mono);font-size:.7rem;color:var(--muted);border-top:1px solid var(--border)">
   <p>© 2026 TrinTech Digital Defense · <a href="/" style="color:var(--muted)">Home</a> · <a href="/#pricing" style="color:var(--muted)">Pricing</a> · <a href="/privacy/" style="color:var(--muted)">Privacy</a></p>

@@ -34,8 +34,8 @@ All prices are in Trinidad & Tobago dollars (TT$). Final scope and quote are con
 - **Advanced Business Security Audit:** TT$1,000, small businesses with five to fifteen devices; optional OSINT.
 - **Full Exposure Audit:** TT$1,500 to TT$2,000, final quote after scoping.
 - **CVE Deep-Dive add-on:** TT$150 per hour.
-- **CCTV Security Assessment:** TT$500 to TT$750, up to five cameras.
-- **CCTV Security Hardening:** TT$1,200 to TT$2,500, final quote after scoping.
+- **CCTV Security Assessment:** TT$500–750, up to five cameras.
+- **CCTV Security Hardening:** TT$1,200–2,500, final quote after scoping.
 
 ## Engagement boundaries
 

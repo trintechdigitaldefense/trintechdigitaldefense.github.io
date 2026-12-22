@@ -51,7 +51,8 @@ body{padding-top:0}
 .site-top nav{display:flex;gap:1.1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
 .site-top nav a{color:var(--muted);text-decoration:none}
 .site-top nav a:hover{color:var(--cyan)}
-@media(max-width:600px){.pc-compare{font-size:.72rem}.site-top nav{display:none}}
+@media(max-width:600px){.pc-compare{font-size:.72rem}.site-top{align-items:flex-start;flex-wrap:wrap;gap:.75rem}.site-top nav{position:static;width:auto;display:flex;flex-wrap:wrap;gap:.75rem;padding:0;background:transparent;backdrop-filter:none;border:0}}
+.site-top nav{position:static;width:auto;padding:0;background:transparent;backdrop-filter:none;border:0}
 [data-theme="light"] .site-top{background:rgba(245,248,250,.97)}
 </style>
 </head>

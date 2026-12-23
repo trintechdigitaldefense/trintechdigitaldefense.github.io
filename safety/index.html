@@ -682,7 +682,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
   <!-- PASSWORDS -->
   <div class="safety-category">
     <h2>&#128274; PASSWORDS &amp; AUTHENTICATION</h2>
-    <p class="cat-desc">Weak passwords are the #1 entry point for attackers. Fix this first.</p>
+    <p class="cat-desc">Weak or reused passwords make account takeover easier. Start with unique passwords and multi-factor authentication.</p>
     <div class="tips-grid">
       <div class="tip-card">
         <div class="tip-num">TIP 01</div>
@@ -693,7 +693,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       <div class="tip-card">
         <div class="tip-num">TIP 02</div>
         <h3>Enable 2FA Everywhere</h3>
-        <p>Two-factor authentication adds a second verification step. Use an authenticator app (Google Authenticator, Authy, Microsoft Authenticator) — never SMS if you can avoid it. SIM-swapping bypasses SMS 2FA entirely.</p>
+        <p>Multi-factor authentication adds another barrier to account takeover. Prefer passkeys or authenticator apps where supported. SMS codes are better than no MFA, but can be exposed through SIM-swap or number-porting attacks.</p>
         <span class="tip-level essential">Essential</span>
       </div>
       <div class="tip-card">
@@ -763,7 +763,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       <div class="tip-card">
         <div class="tip-num">TIP 11</div>
         <h3>Avoid Public WiFi for Sensitive Work</h3>
-        <p>Public networks (cafes, airports, hotels) let other users on the same network see your traffic. Even encrypted HTTPS is safer than HTTP, but attackers can perform SSL-stripping attacks. Use mobile data or a VPN for banking, work logins, and sensitive transactions on public WiFi.</p>
+        <p>Public Wi-Fi can expose you to rogue access points and local network attacks. HTTPS protects the contents of properly secured connections, but check the network name and avoid unexpected certificate warnings or login pages. For sensitive work, prefer a trusted network or mobile data. A reputable VPN can add protection on untrusted networks, but it does not make phishing or unsafe sites safe.</p>
         <span class="tip-level essential">Essential</span>
       </div>
       <div class="tip-card">
@@ -801,7 +801,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       <div class="tip-card">
         <div class="tip-num">TIP 16</div>
         <h3>Install Antivirus &amp; Firewall</h3>
-        <p>Windows Defender is sufficient for most users. macOS has built-in protection but isn't immune. Android apps from Google Play Store are generally safe. Never sideload APKs from unknown sources.</p>
+        <p>Keep your operating system security features and reputable endpoint protection enabled and updated. macOS and Android also need updates and careful app permissions. Prefer official app stores, but remember that store availability does not guarantee an app is safe. Avoid installing APKs from untrusted sources.</p>
         <span class="tip-level essential">Essential</span>
       </div>
       <div class="tip-card">
@@ -860,7 +860,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       <div class="tip-card">
         <div class="tip-num">TIP 23</div>
         <h3>Beware AI Voice Clone Scams</h3>
-        <p>Attackers use AI to clone voices from short samples found on social media, call recordings, or public videos. They call family members or employees pretending to be in crisis to demand urgent payments. 2025 saw thousands of successful voice clone fraud cases. Establish a family "safe word" code and never process a payment request from a voice call without verifying through a separate communication channel.</p>
+        <p>Voice cloning can make a fraudulent call sound like someone you know. Treat urgent requests for money or sensitive information as unverified, even when the voice sounds familiar. Confirm through a separate, previously trusted channel. Families and teams can also agree on a verification phrase, but never rely on voice recognition alone.</p>
         <span class="tip-level essential">Essential</span>
       </div>
       <div class="tip-card">
@@ -878,7 +878,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       <div class="tip-card">
         <div class="tip-num">TIP 26</div>
         <h3>AI Security: Train Your Team</h3>
-        <p>Your employees may not be able to tell the difference between an AI-generated phishing email and a legitimate one. Run regular phishing simulations, require phishing-resistant MFA (not SMS), and teach your team that AI can now create perfect-looking emails from attackers. The 2025 data shows a 160% increase in credential theft from AI-enhanced campaigns. Training is your best defense.</p>
+        <p>AI can help attackers produce convincing, personalised phishing messages. Train employees to verify unusual requests through a separate channel, report suspicious messages, and use phishing-resistant multi-factor authentication where available. Run authorised awareness exercises and improve the process based on what staff learn.</p>
         <span class="tip-level essential">Essential</span>
       </div>
     </div>
@@ -892,7 +892,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       <div class="tip-card">
         <div class="tip-num">TIP 27</div>
         <h3>Use a Hardware Wallet</h3>
-        <p>Cold storage (hardware wallets like Ledger or Trezor) keeps your private keys offline, making them immune to malware, phishing, and remote exploits. Any cryptocurrency not on a hardware wallet is vulnerable to digital theft. Never store significant crypto amounts in exchange wallets or on your phone.</p>
+        <p>A hardware wallet can keep signing keys offline and reduce exposure to some remote attacks, but it is not immune to phishing, malicious transaction approvals, supply-chain tampering, physical theft, or loss of recovery material. Choose a custody method based on the amount, your threat model, and your ability to secure and recover the keys.</p>
         <span class="tip-level essential">Essential</span>
       </div>
       <div class="tip-card">
@@ -935,8 +935,8 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       </div>
       <div class="tip-card">
         <div class="tip-num">TIP 33</div>
-        <h3>Never Pay the Ransom</h3>
-        <p>Paying doesn't guarantee you'll get your data back. It funds future attacks and marks you as a willing target. Law enforcement agencies, including the FBI and Interpol, consistently advise against paying. Your backup is your recovery path. Paying only incentivizes attackers to target more businesses, including your competitors.</p>
+        <h3>Plan Recovery Before an Incident</h3>
+        <p>A payment does not guarantee data recovery or prevent stolen information from being published. Prepare tested offline or otherwise isolated backups and an incident-response plan before an attack. During an incident, involve qualified incident responders, legal counsel, insurers where applicable, and the relevant authorities before making payment decisions.</p>
         <span class="tip-level essential">Essential</span>
       </div>
     </div>
@@ -950,7 +950,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--cyan
       <div class="tip-card">
         <div class="tip-num">TIP 34</div>
         <h3>Employee Security Training</h3>
-        <p>82% of breaches involve a human element. Regular phishing simulations, security awareness training, and clear reporting procedures turn employees from the weakest link into your first line of defense.</p>
+        <p>People are often targeted through phishing, impersonation, and social engineering. Regular security awareness training, clear reporting procedures, and phishing-resistant authentication help employees recognise and report suspicious activity.</p>
         <span class="tip-level essential">Essential</span>
       </div>
       <div class="tip-card">

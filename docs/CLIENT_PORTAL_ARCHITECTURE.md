@@ -67,7 +67,7 @@ Do **not** expose Sentinel, CyberAudit, or CyberGuardian management dashboards o
 
 - Package 1 / Package 2 monitoring stays on client networks (Sentinel sensor, Mirage, etc.)
 - Portal only surfaces **approved** summaries and reports TrinTech publishes to the tenant
-- Human-gated CyberGuardian actions remain operator-controlled; portal may show status, not execute isolate/kill/block
+- CyberGuardian is not part of current managed packages. Any future integration remains disabled until validation and explicit approval; the portal must not execute isolate/kill/block actions.
 
 ## Suggested stack (example)
 

@@ -27,7 +27,7 @@ All prices are in Trinidad & Tobago dollars (TT$). Final scope and quote are con
 
 - **Business Cyber Health Check:** free 15-minute discovery call; the review itself is quoted after scoping.
 - **Managed Package 1:** TT$1,350 per month. Sentinel supervised 24/7 pilot monitoring and reporting, with Mirage enabled only after its site acceptance gate, plus FortifyOne assessment capability.
-- **Managed Package 2:** TT$2,350 per month. Package 1 plus CyberAudit Dashboard. CyberGuardian is listed as a planned pilot coordination component only and is **not available for client deployment or response** until physical lab validation, operational drills and signed acceptance pass.
+- **Managed Package 2:** TT$2,350 per month. Package 1 plus CyberAudit Dashboard. CyberGuardian is maintained separately and is not included in current managed packages.
 - **Monitoring device option:** TT$200 one-time when TrinTech supplies a dedicated monitoring device.
 - **OSINT / website reconnaissance:** TT$150 per hour, two-hour minimum.
 - **Essential Security Audit:** TT$750, micro-businesses with one to five devices.
@@ -44,7 +44,7 @@ All prices are in Trinidad & Tobago dollars (TT$). Final scope and quote are con
 - No passwords, private keys, access tokens or sensitive client evidence should be sent through public contact channels.
 - Monitoring covers only supported, enrolled assets. Human alert review follows the coverage schedule agreed in writing.
 - Sentinel monitoring is not a staffed 24/7 security operations centre.
-- Mirage and CyberGuardian have separate deployment and acceptance gates. CyberGuardian remains NO-GO for client production deployment pending physical lab validation.
+- Mirage has its own deployment and acceptance gate. CyberGuardian is separate from current managed packages and remains unavailable for client production deployment pending physical lab validation.
 
 See the [pricing section](https://trintechdigitaldefense.github.io/#pricing), [Business Cyber Health Check](https://trintechdigitaldefense.github.io/health-check/), [Trust Centre](https://trintechdigitaldefense.github.io/trust/), [Privacy Policy](https://trintechdigitaldefense.github.io/privacy/) and [Terms of Engagement](https://trintechdigitaldefense.github.io/terms/).
 

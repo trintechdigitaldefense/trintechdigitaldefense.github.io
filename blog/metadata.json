@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "trinidad-data-protection-compliance-2026",
+      "title": "Trinidad Data Protection Law 2026: The Compliance Gap Banks and Insurers Can No Longer Ignore",
+      "date": "2026-12-23",
+      "category": "Compliance / Trinidad",
+      "tags": [
+        "data protection",
+        "compliance",
+        "Trinidad",
+        "AI governance",
+        "DPA 2011",
+        "CAIRMC",
+        "regulatory"
+      ],
+      "word_count": 2876,
+      "url": "https://trintechdigitaldefense.github.io/blog/trinidad-data-protection-compliance-2026",
+      "image": "https://trintechdigitaldefense.github.io/images/trinidad-data-protection-compliance-2026.png"
+    },
+    {
       "slug": "ai-security-risks-2026",
       "title": "AI Security Risks in 2026: Prompt Injection, Data Leakage, and the Operator-Level Threat",
       "date": "2026-12-16",

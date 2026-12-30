@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "owasp-web-security-2026",
+      "title": "OWASP Top 10 for Web Applications 2026: What T&T Businesses Need to Know About Web Security",
+      "date": "2026-12-30",
+      "category": "Web Security / OWASP",
+      "tags": [
+        "OWASP",
+        "web security",
+        "vulnerability exploitation",
+        "penetration testing",
+        "Trinidad",
+        "SMB security",
+        "Verizon DBIR"
+      ],
+      "word_count": 3046,
+      "url": "https://trintechdigitaldefense.github.io/blog/owasp-web-security-2026",
+      "image": "https://trintechdigitaldefense.github.io/images/owasp-web-security-2026.png"
+    },
+    {
       "slug": "trinidad-data-protection-compliance-2026",
       "title": "Trinidad Data Protection Law 2026: The Compliance Gap Banks and Insurers Can No Longer Ignore",
       "date": "2026-12-23",
